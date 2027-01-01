@@ -1,6 +1,6 @@
 # OTTERBOT  /  Research headquarters
 
-![The unlit headquarters under a cool night sky, viewed above the entrance](01-Moonlight.png)
+![Warm light shines through the headquarters windows under a cool night sky, viewed above the entrance](01-Moonlight.png)
 
 A personal design study by Eric Ott. I imagined an indoor forest, a waterfall, a library and two rings of offices under one glass roof. The lower levels house an athletics club and research workshops. The Yards in Washington, DC serves as the geographic reference for this hypothetical project.
 
